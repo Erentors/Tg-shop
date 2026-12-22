@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продажа Тг аккаунтов от Качинского</title>
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключение шрифтов Inter и Orbitron для хайтек-стиля -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        tech: ['Orbitron', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            background-image: 
+                radial-gradient(circle at 50% 15%, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 35%, rgba(0, 0, 0, 0) 70%),
+                radial-gradient(circle at 50% 90%, rgba(255, 255, 255, 0.08) 0%, rgba(0, 0, 0, 0) 60%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .neon-text {
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.7), 0 0 28px rgba(255, 255, 255, 0.35);
+        }
+        .neon-glow {
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.18), 0 0 60px rgba(255, 255, 255, 0.08);
+        }
+        .hitech-btn {
+            background: linear-gradient(145deg, #3a3a40, #232327);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 0 15px rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .hitech-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        .hitech-btn:hover::before { left: 100%; }
+        .hitech-btn:hover {
+            border-color: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            transform: translateY(-2px);
+        }
+        .hitech-btn:active { transform: translateY(1px); }
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.92); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .modal-animate { animation: modalFadeIn 0.25s ease-out forwards; }
+        #snowCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        @keyframes pixelWave {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-18deg); }
+            50% { transform: rotate(10deg); }
+            75% { transform: rotate(-14deg); }
+        }
+        .pixel-arm {
+            transform-origin: 20px 18px;
+            animation: pixelWave 1.6s ease-in-out infinite;
+        }
+        @keyframes pixelBob {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-3px); }
+        }
+        .pixel-figure {
+            animation: pixelBob 2.4s ease-in-out infinite;
+            image-rendering: pixelated;
+        }
+    </style>
+</head>
+<body class="text-white font-sans flex flex-col items-center justify-center p-4 sm:p-8 selection:bg-white selection:text-black">
+
+    <canvas id="snowCanvas"></canvas>
+
+    <div class="fixed bottom-0 right-3 sm:right-8 z-20 pointer-events-none select-none flex flex-col items-center">
+        <svg class="pixel-figure w-24 h-24 sm:w-32 sm:h-32 drop-shadow-[0_0_12px_rgba(255,255,255,0.45)]" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <rect x="10" y="2" width="2" height="3" fill="#ffffff"/>
+            <rect x="12" y="4" width="1" height="2" fill="#e5e5e5"/>
+            <rect x="20" y="2" width="2" height="3" fill="#ffffff"/>
+            <rect x="19" y="4" width="1" height="2" fill="#e5e5e5"/>
+            <rect x="10" y="5" width="12" height="10" fill="#0d0d0d"/>
+            <rect x="11" y="5" width="10" height="9" fill="#ffffff"/>
+            <rect x="12" y="14" width="8" height="1" fill="#dcdcdc"/>
+            <rect x="12" y="8" width="3" height="2" fill="#000000"/>
+            <rect x="17" y="8" width="3" height="2" fill="#000000"/>
+            <rect x="12" y="11" width="8" height="1" fill="#000000"/>
+            <rect x="13" y="12" width="6" height="1" fill="#000000"/>
+            <rect x="14" y="11" width="1" height="1" fill="#ffffff"/>
+            <rect x="17" y="11" width="1" height="1" fill="#ffffff"/>
+            <rect x="9" y="15" width="14" height="13" fill="#080808"/>
+            <rect x="10" y="15" width="12" height="13" fill="#141414"/>
+            <rect x="9" y="15" width="14" height="1" fill="#888888"/>
+            <rect x="7" y="16" width="2" height="9" fill="#0d0d0d"/>
+            <rect x="7" y="16" width="1" height="9" fill="#444444"/>
+            <rect x="11" y="28" width="4" height="4" fill="#0a0a0a"/>
+            <rect x="17" y="28" width="4" height="4" fill="#0a0a0a"/>
+            <g class="pixel-arm">
+                <rect x="21" y="11" width="3" height="8" fill="#111111"/>
+                <rect x="23" y="11" width="1" height="8" fill="#666666"/>
+                <rect x="21" y="8" width="4" height="3" fill="#e5e5e5"/>
+            </g>
+        </svg>
+    </div>
+
+    <main class="relative z-10 w-full max-w-2xl flex flex-col items-center text-center gap-8 sm:gap-10">
+        <h1 class="font-tech text-3xl sm:text-5xl font-extrabold tracking-wide neon-text leading-tight">
+            Продажа Тг аккаунтов от Качинского
+        </h1>
+
+        <div class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden border border-white/40 neon-glow bg-black/80 flex items-center justify-center p-10">
+            <svg class="w-full h-full text-white drop-shadow-[0_0_25px_rgba(255,255,255,0.65)]" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21.944 4.105c.265-.99-.45-1.884-1.456-1.503L2.583 9.48c-1.06.407-1.045 1.912.023 2.297l4.644 1.674 1.787 5.512c.247.762 1.195.986 1.76.416l2.548-2.567 4.922 3.635c.81.598 1.958.144 2.155-.847l1.522-15.495zM8.318 12.928l9.124-5.74c.16-.1.326.115.188.243l-7.535 6.845-.294 3.226-1.483-4.574z"/>
+            </svg>
+        </div>
+
+        <button id="openModalBtn" type="button" class="hitech-btn px-8 py-4 rounded-xl font-tech text-sm sm:text-base tracking-wider uppercase text-white">
+            Открыть
+        </button>
+    </main>
+
+    <div id="infoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="modal-animate relative w-full max-w-md rounded-2xl bg-[#111114] border border-white/30 neon-glow p-6 sm:p-8 flex flex-col items-center text-center gap-6">
+            <button id="closeModalIcon" type="button" aria-label="Закрыть окно" class="absolute top-3 right-3 w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+                ✕
+            </button>
+
+            <svg class="w-20 h-14 rounded-md shadow-lg border border-white/20" viewBox="0 0 741 390" xmlns="http://www.w3.org/2000/svg">
+                <rect width="741" height="390" fill="#b22234"/>
+                <path d="M0,45H741M0,105H741M0,165H741M0,225H741M0,285H741M0,345H741" stroke="#fff" stroke-width="30"/>
+                <rect width="296.4" height="210" fill="#3c3b6e"/>
+                <g fill="#fff">
+                    <circle cx="24" cy="21" r="7"/><circle cx="74" cy="21" r="7"/><circle cx="124" cy="21" r="7"/><circle cx="174" cy="21" r="7"/><circle cx="224" cy="21" r="7"/><circle cx="274" cy="21" r="7"/>
+                    <circle cx="49" cy="42" r="7"/><circle cx="99" cy="42" r="7"/><circle cx="149" cy="42" r="7"/><circle cx="199" cy="42" r="7"/><circle cx="249" cy="42" r="7"/>
+                    <circle cx="24" cy="63" r="7"/><circle cx="74" cy="63" r="7"/><circle cx="124" cy="63" r="7"/><circle cx="174" cy="63" r="7"/><circle cx="224" cy="63" r="7"/><circle cx="274" cy="63" r="7"/>
+                    <circle cx="49" cy="84" r="7"/><circle cx="99" cy="84" r="7"/><circle cx="149" cy="84" r="7"/><circle cx="199" cy="84" r="7"/><circle cx="249" cy="84" r="7"/>
+                    <circle cx="24" cy="105" r="7"/><circle cx="74" cy="105" r="7"/><circle cx="124" cy="105" r="7"/><circle cx="174" cy="105" r="7"/><circle cx="224" cy="105" r="7"/><circle cx="274" cy="105" r="7"/>
+                    <circle cx="49" cy="126" r="7"/><circle cx="99" cy="126" r="7"/><circle cx="149" cy="126" r="7"/><circle cx="199" cy="126" r="7"/><circle cx="249" cy="126" r="7"/>
+                    <circle cx="24" cy="147" r="7"/><circle cx="74" cy="147" r="7"/><circle cx="124" cy="147" r="7"/><circle cx="174" cy="147" r="7"/><circle cx="224" cy="147" r="7"/><circle cx="274" cy="147" r="7"/>
+                    <circle cx="49" cy="168" r="7"/><circle cx="99" cy="168" r="7"/><circle cx="149" cy="168" r="7"/><circle cx="199" cy="168" r="7"/><circle cx="249" cy="168" r="7"/>
+                    <circle cx="24" cy="189" r="7"/><circle cx="74" cy="189" r="7"/><circle cx="124" cy="189" r="7"/><circle cx="174" cy="189" r="7"/><circle cx="224" cy="189" r="7"/><circle cx="274" cy="189" r="7"/>
+                </g>
+            </svg>
+
+            <p class="font-tech text-lg sm:text-xl font-bold text-white neon-text leading-snug">
+                Американский вирт 25 зв, не использовался
+            </p>
+
+            <a href="https://t.me/Kazhynskzybot" target="_blank" rel="noopener noreferrer" class="hitech-btn w-full py-3.5 rounded-xl font-tech text-sm sm:text-base tracking-wider uppercase text-white flex items-center justify-center gap-2">
+                @Kazhynskzybot
+            </a>
+
+            <p class="text-sm text-gray-300 border-t border-white/10 pt-4 w-full">
+                Обратитесь в телеграмм бот Качинского —
+                <a href="https://t.me/Kazhynskzybot" target="_blank" rel="noopener noreferrer" class="text-white font-semibold underline decoration-white/40 hover:decoration-white transition">
+                    @Kazhynskzybot
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const openModalBtn = document.getElementById('openModalBtn');
+        const infoModal = document.getElementById('infoModal');
+        const closeModalIcon = document.getElementById('closeModalIcon');
+
+        function openModal() {
+            infoModal.classList.remove('hidden');
+            infoModal.classList.add('flex');
+        }
+        function closeModal() {
+            infoModal.classList.add('hidden');
+            infoModal.classList.remove('flex');
+        }
+
+        openModalBtn.addEventListener('click', openModal);
+        closeModalIcon.addEventListener('click', closeModal);
+        infoModal.addEventListener('click', (event) => {
+            if (event.target === infoModal) closeModal();
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !infoModal.classList.contains('hidden')) closeModal();
+        });
+
+        const canvas = document.getElementById('snowCanvas');
+        const ctx = canvas.getContext('2d');
+        let snowflakes = [];
+
+        function resizeSnowCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        function createSnowflakes() {
+            const count = Math.min(120, Math.floor((window.innerWidth * window.innerHeight) / 9000));
+            snowflakes = [];
+            for (let i = 0; i < count; i++) {
+                snowflakes.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    radius: Math.random() * 2.5 + 0.8,
+                    speedY: Math.random() * 1.4 + 0.5,
+                    speedX: Math.random() * 0.6 - 0.3,
+                    opacity: Math.random() * 0.65 + 0.25
+                });
+            }
+        }
+        function updateAndDrawSnow() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (const flake of snowflakes) {
+                flake.y += flake.speedY;
+                flake.x += flake.speedX + Math.sin(flake.y * 0.015) * 0.25;
+                if (flake.y > canvas.height) {
+                    flake.y = -5;
+                    flake.x = Math.random() * canvas.width;
+                }
+                if (flake.x > canvas.width) flake.x = 0;
+                if (flake.x < 0) flake.x = canvas.width;
+                ctx.beginPath();
+                ctx.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${flake.opacity})`;
+                ctx.fill();
+            }
+            requestAnimationFrame(updateAndDrawSnow);
+        }
+
+        window.addEventListener('resize', () => {
+            resizeSnowCanvas();
+            createSnowflakes();
+        });
+        window.addEventListener('load', () => {
+            resizeSnowCanvas();
+            createSnowflakes();
+            updateAndDrawSnow();
+        });
+    </script>
+</body>
+</html>
